@@ -1,3 +1,10 @@
+## Hi, I'm Jomer P. San Diego Jr.
+A passionate Fullstack Web Developer | Senior Software Engineer | Aeon Credit Service System Inc. Philippines  
+
+### 👉 Connect With Me 📩 (jomersan0619@gmail.com)
+
+### 👉 About Me 🌍 (https://jpsd-api.onrender.com/)
+
 Sometimes passion blooms as you dive deeper. Imagine learning "Web Development", then suddently understand how website works. - it's like opening a treasure chest of digital secrets!
 
 # 💻 Tech Stack:
